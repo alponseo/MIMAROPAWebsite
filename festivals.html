@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Festivals & Events — MIMAROPA Tourism</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+
+<nav class="navbar-main navbar navbar-expand-lg">
+  <div class="container">
+    <a href="index.html" class="navbar-brand">
+      <div class="navbar-brand-wrap">
+        <div class="brand-emblem">M</div>
+        <div class="brand-text">
+          <div class="region-label">Region IV-B</div>
+          <div class="region-name">MIMAROPA</div>
+        </div>
+      </div>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="mainNav">
+      <ul class="navbar-nav ms-auto gap-1">
+        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="destinations.html">Where to Go</a></li>
+        <li class="nav-item"><a class="nav-link" href="products.html">What to Buy</a></li>
+        <li class="nav-item"><a class="nav-link active" href="festivals.html">Festivals</a></li>
+        <li class="nav-item"><a class="nav-link" href="developer.html">Developer</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+
+<section class="page-hero" style="background:linear-gradient(160deg,rgba(100,20,20,.88) 0%,rgba(224,123,57,.6) 100%),url('https://images.unsplash.com/photo-1533174072545-7a4b6ad7a6c3?w=1600&q=70') center/cover no-repeat;">
+  <div class="container page-hero-content">
+    <nav aria-label="breadcrumb">
+      <ol class="breadcrumb breadcrumb-custom">
+        <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+        <li class="breadcrumb-item active">Festivals & Events</li>
+      </ol>
+    </nav>
+    <h1 class="page-hero-title fade-up">Festivals &amp; <span style="color:var(--gold)">Events</span></h1>
+    <p class="page-hero-sub fade-up delay-1">Celebrate the vibrant culture and traditions of MIMAROPA</p>
+  </div>
+</section>
+
+
+<div class="container filters-row">
+  <div class="d-flex flex-wrap gap-2">
+    <button class="filter-btn active" data-filter="all">All Festivals</button>
+    <button class="filter-btn" data-filter="religious">Religious</button>
+    <button class="filter-btn" data-filter="cultural">Cultural</button>
+    <button class="filter-btn" data-filter="founding">Founding Anniv.</button>
+    <button class="filter-btn" data-filter="nature">Nature & Harvest</button>
+  </div>
+</div>
+
+
+<section class="section-pad" style="padding-top:0">
+  <div class="container">
+    <div class="row g-4">
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up" data-category="religious">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/moriones.jpg" alt="Moriones Festival" />
+            <span class="card-category-badge">Marinduque</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Moriones Festival</h5>
+            <p class="card-text">Holy Week celebration where participants in elaborate Roman soldier masks reenact the story of Longinus — one of the Philippines' most unique religious festivals.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> Holy Week (March/April)
+            </div>
+            <a href="festivals/moriones.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up delay-1" data-category="cultural">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/kalap.jpg" alt="Kalap Festival" />
+            <span class="card-category-badge">Oriental Mindoro</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Kalap Festival</h5>
+            <p class="card-text">Calapan City's foundation celebration (March 21) featuring street dancing, civic parades, cultural shows, and trade fairs.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> March 21 (Calapan City Day)
+            </div>
+            <a href="festivals/kalap.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up delay-2" data-category="founding">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/baragatan.jpg" alt="Baragatan Festival" />
+            <span class="card-category-badge">Palawan</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Baragatan sa Palawan</h5>
+            <p class="card-text">Palawan's grand provincial festival during its founding anniversary, featuring street dancing, trade fairs, cultural shows, and sports competitions.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> June (Founding Anniversary)
+            </div>
+            <a href="festivals/baragatan.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up" data-category="cultural">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/pandang.jpg" alt="Pandang Gitab Festival" />
+            <span class="card-category-badge">Oriental Mindoro</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Pandang Gitab Festival</h5>
+            <p class="card-text">Oriental Mindoro's provincial thanksgiving festival (April 30) known as the "Festival of Lights," with street dancing and cultural programs.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> April 30
+            </div>
+            <a href="festivals/pandang.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up delay-1" data-category="nature">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/biniray.jpg" alt="Biniray Festival" />
+            <span class="card-category-badge">Romblon</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Biniray Festival</h5>
+            <p class="card-text">Romblon's Sto. Niño celebration in January, highlighted by street dancing and a fluvial procession in Romblon Bay.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> January
+            </div>
+            <a href="festivals/biniray.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up delay-2" data-category="cultural">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/arawatan.jpg" alt="Arawatan Festival" />
+            <span class="card-category-badge">Occidental Mindoro</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Arawatan Festival</h5>
+            <p class="card-text">Occidental Mindoro's founding anniversary celebration in Mamburao (Nov 15), featuring performances, fairs, and province-wide participation.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> November 15
+            </div>
+            <a href="festivals/arawatan.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up" data-category="religious">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/mayo.jpg" alt="Sta. Cruz de Mayo" />
+            <span class="card-category-badge">Marinduque</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Sta. Cruz de Mayo</h5>
+            <p class="card-text">A month-long religious festival in Marinduque honoring the Holy Cross through floral street offerings, processions, and evening programs throughout May.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> May
+            </div>
+            <a href="festivals/sta-cruz-de-mayo.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up delay-1" data-category="nature">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/balayong.webp" alt="Balayong Festival" />
+            <span class="card-category-badge">Palawan</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Balayong Festival</h5>
+            <p class="card-text">Puerto Princesa City's founding anniversary (March 4), celebrating the Balayong (Palawan cherry) with parades and performances.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> March 4
+            </div>
+            <a href="festivals/balayong.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="col-md-6 col-lg-4 filterable-card fade-up delay-2" data-category="religious">
+        <div class="tourism-card">
+          <div class="card-img-wrapper">
+            <img src="festival.img/immaculafa.jpg" alt="Palawan Fiesta" />
+            <span class="card-category-badge">Palawan</span>
+          </div>
+          <div class="card-body-custom">
+            <h5 class="card-title">Immaculada Concepcion Fiesta</h5>
+            <p class="card-text">Puerto Princesa City's patron saint fiesta honoring the Immaculate Conception — featuring processions, cultural programs, and a vibrant trade fair along the bay.</p>
+            <div class="d-flex align-items-center gap-2 mb-2" style="font-size:.78rem;color:var(--text-muted)">
+              <i class="fas fa-calendar" style="color:var(--primary)"></i> December 8
+            </div>
+            <a href="festivals/immaculada.html" class="card-link-btn">Discover <i class="fas fa-arrow-right"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+<footer class="footer-main">
+  <div class="container">
+    <div class="row g-5">
+      <div class="col-lg-4">
+        <div class="footer-brand-name">MIMAROPA Tourism</div>
+        <div class="footer-tagline mb-3">Discover the Hidden Pearls</div>
+        <p class="footer-desc">Region IV-B of the Philippines — a breathtaking archipelago of
+          over 500 islands encompassing the provinces of Mindoro,
+          Marinduque, Romblon, and Palawan.</p>
+        <div class="footer-social mt-3">
+          <a href="https://www.facebook.com/share/17ywXKFUvd/?mibextid=wwXIfr" target="_blank" class="social-icon">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://www.instagram.com/alponseo.m?igsh=bDE3YjZmeXZtZXFv&utm_source=qr" target="_blank" class="social-icon">
+            <i class="fab fa-instagram"></i>
+          </a>
+          <a href="https://x.com/alphonsemarco?s=21" target="_blank" class="social-icon">
+            <i class="fab fa-twitter"></i>
+          </a>
+          <a href="https://youtube.com/@alphonsemarco7876?si=pDKVXq-N9rbQ5zuY" target="_blank" class="social-icon">
+            <i class="fab fa-youtube"></i>
+          </a>
+          <a href="https://www.tiktok.com/@alphonsemarco?_r=1&_t=ZS-968enkqgFHz" target="_blank" class="social-icon">
+            <i class="fab fa-tiktok"></i>
+          </a>
+        </div>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="footer-heading">Explore</h6>
+        <ul class="footer-links">
+          <li><a href="index.html"><i class="fas fa-chevron-right fa-xs"></i> Home</a></li>
+          <li><a href="destinations.html"><i class="fas fa-chevron-right fa-xs"></i> Destinations</a></li>
+          <li><a href="products.html"><i class="fas fa-chevron-right fa-xs"></i> Products</a></li>
+          <li><a href="festivals.html"><i class="fas fa-chevron-right fa-xs"></i> Festivals</a></li>
+          <li><a href="developer.html"><i class="fas fa-chevron-right fa-xs"></i> Developer</a></li>
+        </ul>
+      </div>
+      <div class="col-6 col-lg-2">
+        <h6 class="footer-heading">Provinces</h6>
+        <ul class="footer-links">
+          <li><a href="#"><i class="fas fa-map-pin fa-xs"></i> Palawan</a></li>
+          <li><a href="#"><i class="fas fa-map-pin fa-xs"></i> Romblon</a></li>
+          <li><a href="#"><i class="fas fa-map-pin fa-xs"></i> Marinduque</a></li>
+          <li><a href="#"><i class="fas fa-map-pin fa-xs"></i> Occ. Mindoro</a></li>
+          <li><a href="#"><i class="fas fa-map-pin fa-xs"></i> Or. Mindoro</a></li>
+        </ul>
+      </div>
+      <div class="col-lg-4">
+        <h6 class="footer-heading">Contact</h6>
+        <ul class="footer-links">
+          <li>
+            <a href="https://www.google.com/maps/place/Puerto+Princesa+City,+Palawan/@9.8996843,118.4540263,10z/data=!3m1!4b1!4m6!3m5!1s0x33b563d0ca09d6a5:0x90c9795757496f8d!8m2!3d9.7856257!4d118.626479!16zL20vMDZzNWQ0?entry=ttu&g_ep=EgoyMDI2MDUwMi4wIKXMDSoASAFQAw%3D%3D" target="_blank"
+              ><i class="fas fa-map-marker-alt"></i> Puerto Princesa City, Palawan</a>
+          </li>
+          <li><a href="mailto:tourism@mimaropa.ph"><i class="fas fa-envelope"></i> tourism@mimaropa.ph</a></li>
+          <li><a href="tel:+6348555123"><i class="fas fa-phone"></i> (048) 555-1234</a></li>
+          <li><a href="#"><i class="fas fa-globe"></i> www.mimaropa-tourism.ph</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="row align-items-center">
+        <div class="col-md-6">© 2025 MIMAROPA Tourism. All rights reserved.</div>
+        <div class="col-md-6 text-md-end mt-2 mt-md-0">Designed by Alfonso Marco Caralipio</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<button id="backToTop" style="position:fixed;bottom:2rem;right:2rem;width:44px;height:44px;border-radius:50%;background:var(--primary);border:none;color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;transition:opacity .3s;z-index:999;box-shadow:var(--shadow-md);">
+  <i class="fas fa-chevron-up"></i>
+</button>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

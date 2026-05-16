@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hero Font Preview</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Cinzel:wght@600;700&family=Cormorant+Garamond:wght@600;700&family=Libre+Baskerville:wght@700&family=Lora:wght@600;700&family=Merriweather:wght@700;900&family=Playfair+Display:wght@700;800&family=Prata&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --gold: #d4a843;
+      --white: #ffffff;
+      --overlay: linear-gradient(160deg, rgba(14,74,48,.88) 0%, rgba(26,107,74,.55) 45%, rgba(27,127,166,.45) 100%);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: "DM Sans", sans-serif;
+      background: #0f1712;
+      color: #fff;
+      padding: 2rem 1rem;
+    }
+    .wrap {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 0.6rem;
+      font-size: 1.4rem;
+    }
+    p.top-note {
+      margin: 0 0 1.5rem;
+      color: rgba(255,255,255,.75);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 1rem;
+    }
+    .card {
+      border-radius: 14px;
+      overflow: hidden;
+      border: 1px solid rgba(255,255,255,.14);
+      background: #152119;
+    }
+    .preview {
+      position: relative;
+      min-height: 260px;
+      padding: 1rem;
+      display: flex;
+      align-items: end;
+      background:
+        var(--overlay),
+        url("https://images.unsplash.com/photo-1518509562904-e7ef99cdcc86?w=1400&q=80") center/cover no-repeat;
+    }
+    .sample {
+      line-height: 0.95;
+      letter-spacing: -0.01em;
+      color: var(--white);
+      text-shadow: 0 8px 24px rgba(0,0,0,.35);
+      font-size: clamp(2rem, 4.2vw, 3.5rem);
+      margin: 0;
+    }
+    .sample .gold { color: var(--gold); font-style: italic; }
+    .meta {
+      padding: 0.8rem 1rem 1rem;
+      background: rgba(0,0,0,.22);
+    }
+    .meta strong { font-size: .95rem; }
+    .meta code {
+      display: inline-block;
+      margin-top: .45rem;
+      color: #ace8c2;
+      font-size: .78rem;
+      background: rgba(0,0,0,.24);
+      padding: .22rem .4rem;
+      border-radius: 5px;
+    }
+    .playfair .sample { font-family: "Playfair Display", serif; font-weight: 800; }
+    .cormorant .sample { font-family: "Cormorant Garamond", serif; font-weight: 700; }
+    .prata .sample { font-family: "Prata", serif; font-weight: 400; }
+    .merriweather .sample { font-family: "Merriweather", serif; font-weight: 900; }
+    .lora .sample { font-family: "Lora", serif; font-weight: 700; }
+    .libre .sample { font-family: "Libre Baskerville", serif; font-weight: 700; }
+    .cinzel .sample { font-family: "Cinzel", serif; font-weight: 700; text-transform: none; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>Professional Font Previews for Hero Title</h1>
+    <p class="top-note">Text sample: "Discover MIMAROPA Untouched Paradise"</p>
+    <div class="grid">
+      <article class="card playfair">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Playfair Display (current style baseline)</strong><br>
+          <code>font-family: "Playfair Display", serif;</code>
+        </div>
+      </article>
+
+      <article class="card cormorant">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Cormorant Garamond</strong><br>
+          <code>font-family: "Cormorant Garamond", serif;</code>
+        </div>
+      </article>
+
+      <article class="card prata">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Prata</strong><br>
+          <code>font-family: "Prata", serif;</code>
+        </div>
+      </article>
+
+      <article class="card merriweather">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Merriweather</strong><br>
+          <code>font-family: "Merriweather", serif;</code>
+        </div>
+      </article>
+
+      <article class="card lora">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Lora</strong><br>
+          <code>font-family: "Lora", serif;</code>
+        </div>
+      </article>
+
+      <article class="card libre">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Libre Baskerville</strong><br>
+          <code>font-family: "Libre Baskerville", serif;</code>
+        </div>
+      </article>
+
+      <article class="card cinzel">
+        <div class="preview">
+          <h2 class="sample">Discover<br><span class="gold">MIMAROPA</span><br>Untouched Paradise</h2>
+        </div>
+        <div class="meta">
+          <strong>Cinzel</strong><br>
+          <code>font-family: "Cinzel", serif;</code>
+        </div>
+      </article>
+    </div>
+  </div>
+</body>
+</html>
